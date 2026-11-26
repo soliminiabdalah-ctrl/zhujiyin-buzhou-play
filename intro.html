@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+<script>
+addEventListener('error', event => {
+  const script = event.target;
+  if (!(script instanceof HTMLScriptElement) || script.type !== 'module' || !script.src || window.intro || window.__ready) return;
+  const report = JSON.stringify({time: new Date().toISOString(), type: 'entry-module', resource: new URL(script.src).pathname});
+  function show() {
+    const status = document.getElementById('status') || document.getElementById('loadLabel');
+    if (!status || status.dataset.entryError) return;
+    status.dataset.entryError = 'true';
+    status.textContent = '游戏组件加载失败。';
+    const legacyLoader = document.getElementById('load');
+    if (legacyLoader) {
+      legacyLoader.removeAttribute('aria-hidden');
+      legacyLoader.style.pointerEvents = 'auto';
+    }
+    status.setAttribute('role', 'alert');
+    const progress = document.getElementById('load-progress');
+    if (progress) progress.hidden = true;
+    const retry = document.createElement('button');
+    retry.type = 'button'; retry.textContent = '重新载入'; retry.onclick = () => location.reload();
+    const copy = document.createElement('button');
+    copy.type = 'button'; copy.textContent = '复制诊断信息';
+    copy.onclick = async () => {
+      try { await navigator.clipboard.writeText(report);copy.textContent = '已复制'; }
+      catch {
+        const details = document.createElement('textarea');
+        details.readOnly = true; details.value = report;
+        details.setAttribute('aria-label', '诊断信息');
+        status.append(details); details.focus(); details.select();
+      }
+    };
+    status.append(retry, copy);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show, {once:true});
+  else show();
+}, true);
+</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#121c23">
+    <link rel="icon" href="data:,">
+    <title>烛九阴 · 不周山</title>
+    <script type="module" crossorigin src="./assets/intro-DuYU4U6X.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three.core-DtjtRha-.js">
+    <link rel="modulepreload" crossorigin href="./assets/three.module-oKr82c2z.js">
+    <link rel="modulepreload" crossorigin href="./assets/runtime-faults-BpKUEKUQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/noise-D9IUCAHK.js">
+    <link rel="modulepreload" crossorigin href="./assets/trial-mode-1Nwp-UD8.js">
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-uBIymjUX.js">
+    <link rel="modulepreload" crossorigin href="./assets/realm-weather-CG1MjPjr.js">
+    <link rel="modulepreload" crossorigin href="./assets/globals-29H6lCK0.js">
+    <link rel="modulepreload" crossorigin href="./assets/BufferGeometryUtils-WOx_-h3q.js">
+    <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-ClMm1rNm.js">
+    <link rel="modulepreload" crossorigin href="./assets/glsl-BgzraZja.js">
+    <link rel="modulepreload" crossorigin href="./assets/atmosphere-BM5K4RMO.js">
+    <link rel="modulepreload" crossorigin href="./assets/props-geo-Df9GNdKb.js">
+    <link rel="modulepreload" crossorigin href="./assets/ground-glsl-B_t_Z4yP.js">
+    <link rel="modulepreload" crossorigin href="./assets/props-stone-B5RRK--l.js">
+    <link rel="modulepreload" crossorigin href="./assets/props-pavilion-INMiXNd3.js">
+    <link rel="modulepreload" crossorigin href="./assets/bed-profile-CHPiwxEp.js">
+    <link rel="modulepreload" crossorigin href="./assets/headland-layout-BZQr7jAU.js">
+    <link rel="modulepreload" crossorigin href="./assets/MeshBVH-BZRADFqr.js">
+    <link rel="modulepreload" crossorigin href="./assets/landscape-DOUgOAya.js">
+    <link rel="modulepreload" crossorigin href="./assets/cataract-CFq6d70Z.js">
+    <link rel="stylesheet" crossorigin href="./assets/runtime-faults-CtlRIOnE.css">
+    <link rel="stylesheet" crossorigin href="./assets/intro-DWPw24U5.css">
+  </head>
+  <body>
+    <main id="stage" aria-label="烛九阴实时电影序章">
+      <canvas id="mountain" tabindex="-1" aria-label="不周山实时三维场景"></canvas>
+      <video id="film" muted playsinline preload="none" hidden aria-label="不周山电影序章"></video>
+      <div id="soundscape" hidden><audio id="score" preload="none"></audio></div>
+      <div id="darken"></div>
+      <section class="title-card" id="title-card" aria-label="烛九阴，不周山">
+        <h1 id="title" aria-label="烛九阴">
+          <img src="./intro-assets/title-glyph-1.png" alt="" width="312" height="270">
+          <img src="./intro-assets/title-glyph-2.png" alt="" width="314" height="290">
+          <img src="./intro-assets/title-glyph-3.png" alt="" width="244" height="306">
+        </h1>
+        <p>不周山</p>
+      </section>
+      <nav id="cinema-controls" aria-label="序章控制">
+        <button id="audio" type="button" aria-pressed="false">开启声音</button>
+        <button id="skip" type="button">跳过</button>
+      </nav>
+      <div class="actions" id="actions" hidden>
+        <button id="enter" type="button">进入游戏 <span aria-hidden="true">→</span></button>
+        <button id="replay" type="button">重播</button>
+      </div>
+      <nav id="world-controls" aria-label="实时场景操作" hidden>
+        <p id="location">临崖洞府</p>
+        <p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动 · 拖动视角</p>
+        <button id="open-map" type="button" hidden>地图 <kbd>M</kbd></button>
+        <a id="longwind-link" href="./index.html">返回长风</a>
+        <button id="fullscreen" type="button">全屏</button>
+        <button id="game-audio" type="button" aria-pressed="false" hidden>开启声音</button>
+      </nav>
+      <div id="mount-controls" hidden>
+        <p id="mount-prompt" role="status"></p>
+        <button id="fly-palace" type="button" hidden>飞往宫殿</button>
+      </div>
+      <p role="status" id="status">准备场景…</p>
+      <progress id="load-progress" value="0" max="100" aria-label="游戏加载进度"></progress>
+    </main>
+  </body>
+</html>

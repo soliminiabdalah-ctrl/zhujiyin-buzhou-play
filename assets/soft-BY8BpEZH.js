@@ -1,0 +1,1 @@
+import{t as e}from"./soft-Dyf9kCYI.js";export{e as createSoft};

@@ -1,0 +1,1 @@
+[`localhost`,`127.0.0.1`,`[::1]`].includes(location.hostname);var e=new URL(`./player-assets/`,document.baseURI),t=new URL(`./wusuo/index.html`,document.baseURI);export{t as n,e as t};

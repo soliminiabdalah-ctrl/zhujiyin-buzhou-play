@@ -1,0 +1,1 @@
+import{s as e}from"./atmosphere-BM5K4RMO.js";export{e as patchMaterial};

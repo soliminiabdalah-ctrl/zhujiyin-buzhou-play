@@ -1,0 +1,168 @@
+{
+  "asset": {
+    "generator": "Buzhou meshoptimizer scan preparation",
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "boulder_01"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "boulder_01",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "occlusionTexture": {
+        "index": 2,
+        "strength": 0.8
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "rock_PROXY_5m.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/jpeg",
+      "name": "boulder_01_nor_gl",
+      "uri": "textures/boulder_01_nor_gl_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "boulder_01_diff",
+      "uri": "textures/boulder_01_diff_2k.jpg"
+    },
+    {
+      "mimeType": "image/jpeg",
+      "name": "boulder_01_rough",
+      "uri": "textures/boulder_01_arm_2k.jpg"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 15822,
+      "type": "VEC3",
+      "min": [
+        -0.7471988797187805,
+        -0.07262469828128815,
+        -0.9484404921531677
+      ],
+      "max": [
+        0.5239759087562561,
+        0.9301872253417969,
+        0.8814364671707153
+      ],
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "componentType": 5126,
+      "count": 15822,
+      "type": "VEC3",
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "componentType": 5126,
+      "count": 15822,
+      "type": "VEC2",
+      "bufferView": 2,
+      "byteOffset": 0
+    },
+    {
+      "componentType": 5123,
+      "count": 49494,
+      "type": "SCALAR",
+      "bufferView": 3,
+      "byteOffset": 0
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 189864,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 189864,
+      "byteLength": 189864,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 379728,
+      "byteLength": 126576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 506304,
+      "byteLength": 98988,
+      "target": 34963
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "boulder_01.bin",
+      "byteLength": 605292
+    }
+  ]
+}
