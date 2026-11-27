@@ -638,14 +638,14 @@
       "sha256": "05b1c131776239130593d6d31b6d0c810ad79dfcfae19e5caf419a18bb50660d"
     },
     {
-      "path": "assets/intro-DuYU4U6X.js",
-      "bytes": 68444,
-      "sha256": "a3f83e1be2f6ef88cfd287ff96a46e165babcb35a5ee6170f91d6490748bf55c"
+      "path": "assets/intro-45PrNCDi.css",
+      "bytes": 8310,
+      "sha256": "12a53ee91d82e62085061bd3bb621feb0a2cabc246f778f24c82e857c8ff073d"
     },
     {
-      "path": "assets/intro-DWPw24U5.css",
-      "bytes": 8260,
-      "sha256": "541bbbc3648cdf2630f49faf5005883a10ba0b20abec59dc8eec31c69f0b25d9"
+      "path": "assets/intro-CwyN2PJ4.js",
+      "bytes": 68529,
+      "sha256": "54c72674c719cb0c09acf8c022177a79dec3376b40860d9739e3923743b9879b"
     },
     {
       "path": "assets/ir-BoLzOS-K.js",
@@ -1483,9 +1483,9 @@
       "sha256": "71dc25038f6ac4e2240ec6074f9e3ca3eebcd499c1553a1fad43912eb9bd3a8e"
     },
     {
-      "path": "assets/SnowLuanRealm-DK7IESLv.js",
-      "bytes": 78070,
-      "sha256": "56332a4712579709ba5358a77f53f029281e2e5b8de3f21e55a029640ce7b1e9"
+      "path": "assets/SnowLuanRealm-C-3ba8Ht.js",
+      "bytes": 78199,
+      "sha256": "0a576e8bd60d7327230a30d89fac457c9c7fdaa0e587d7f4c28f2f7bfed3739d"
     },
     {
       "path": "assets/SnowLuanWorld-C4Van3Yk.js",
@@ -1733,9 +1733,9 @@
       "sha256": "10cde5d9f937928b7915315c1c5b57e2444bb36e28fb32d722900b75967f85f5"
     },
     {
-      "path": "assets/trial-6kJqeW6C.css",
-      "bytes": 2046,
-      "sha256": "f8e79c9f2a8bb33f76fa1a709a1118b91b121f7ce636fa3a75b34025c2a94908"
+      "path": "assets/trial-D7KUXwId.css",
+      "bytes": 2390,
+      "sha256": "783882ae160fa97457257d3301f279af8b151c16250cfdc8f1255bb47dd4bb99"
     },
     {
       "path": "assets/trial-mode-1Nwp-UD8.js",
@@ -2079,8 +2079,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 2640,
-      "sha256": "5fffa459f77f836c3a5b7246be974b3101bc450e5e771e6cb479b261825f760b"
+      "bytes": 4630,
+      "sha256": "4f7a70b6d1161739956831d85ab9ea3846b2f3487c21c2cfe03727c43275e103"
     },
     {
       "path": "intro-assets/不周山-短版.mp4",
@@ -2108,9 +2108,24 @@
       "sha256": "6127068ce3294989e4285ccb2f37468d05184c2dc601fddc9ed36bbc2e22c60c"
     },
     {
+      "path": "intro-assets/poster-home.webp",
+      "bytes": 53610,
+      "sha256": "03cb6dec8a9359145b0384d490ceff737a78c4871a8efbda7b67a7e674f8e541"
+    },
+    {
+      "path": "intro-assets/poster-mobile.webp",
+      "bytes": 27790,
+      "sha256": "d0d467c76b09aba2bf557c1666a20cb82ce7cfb2cb944d23e9818db3d31d050a"
+    },
+    {
       "path": "intro-assets/poster.jpg",
       "bytes": 215272,
       "sha256": "8435d8eababf5c4a5f9248d42292b3a7c780ffe96fa00a1d894d1d955abcc03e"
+    },
+    {
+      "path": "intro-assets/social-cover.jpg",
+      "bytes": 121076,
+      "sha256": "f7188ad735d4a72ef098e95fe496c39dfcf788e9d0dc6e69de6088e90d639843"
     },
     {
       "path": "intro-assets/title-glyph-1.png",
@@ -2130,7 +2145,7 @@
     {
       "path": "intro.html",
       "bytes": 6231,
-      "sha256": "2d26eaf37132ed0ddd70ce3a1006ade5021bc89fa7173474ba603af70be94725"
+      "sha256": "b54ec3258e507e057e03276a44f42880a8e805411f689f0357e35d89a7fb0db9"
     },
     {
       "path": "LICENSE",
@@ -2171,6 +2186,11 @@
       "path": "player-assets/sword.glb",
       "bytes": 333120,
       "sha256": "8a742d65f98176b9971a56d95fe056ae758c41febe7598c7cb0fc30a944f343a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1678,
+      "sha256": "27c07aad3de11d2e3840e6b8915888b8f47053da2f5b08ccce2c5ce57741b8b7"
     },
     {
       "path": "wusuo/assets/chars/boss/anim/tripo-out/retarget-7-bb11e6f6/model.glb",
